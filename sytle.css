@@ -1,0 +1,395 @@
+.SubAll {
+    background-color: #ffbf78;
+
+    height: 300%;
+
+}
+
+.i1 {
+    width: 70px;
+    border-radius: 20px;
+    margin-left: 250px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.main {
+    display: flex;
+    gap: 20px;
+}
+
+.a1 {
+
+    margin-top: 30px;
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin-left: 730px;
+}
+
+.a2 {
+    text-decoration: none;
+}
+
+.a2:hover {
+    color: black;
+}
+
+.main2 {
+
+    background-image: url('./images/main.jpg');
+    height: 400px;
+    width: 1200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin-left: 250px;
+    background-size: 1200px;
+    margin-bottom: 90px;
+    border-style: solid;
+    border-color: black;
+}
+
+pre {
+
+    color: white;
+    padding-top: 50px;
+    font-size: larger;
+    font-style: inherit;
+    font-family: cursive;
+    margin-left: 130px;
+}
+
+h1 {
+    margin-left: 130px;
+    color: white;
+    font: bold;
+}
+
+.b2 {
+    margin-top: 150px;
+    margin-left: 560px;
+    border-radius: 10px;
+    background-color: rgba(247, 48, 48, 0.733);
+    cursor: pointer;
+
+}
+
+.b2:hover {
+    background-color: black;
+    color: white;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+
+h2 {
+    text-align: center;
+    color: black;
+
+}
+
+.i2 {
+    text-align: center;
+    color: black;
+}
+
+.c1 {
+    background-image: url('./images/c1.jpg');
+    background-size: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150px;
+    width: 200px;
+    color: white;
+    text-align: center;
+    border-radius: 30px;
+    margin-left: 130px;
+}
+
+.c1:hover,
+.c2:hover,
+.c3:hover,
+.c4:hover {
+    color: skyblue;
+    font-style: italic;
+}
+
+.c2 {
+    background-image: url('./images/c2.jpg');
+    background-size: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150px;
+    width: 200px;
+    color: white;
+    text-align: center;
+    border-radius: 30px;
+    margin-left: 130px;
+}
+
+.c3 {
+    background-image: url('./images/c3.jpg');
+    background-size: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150px;
+    width: 200px;
+    color: white;
+    text-align: center;
+    border-radius: 30px;
+    margin-left: 100px;
+}
+
+.c4 {
+    background-image: url('./images/c4.jpg');
+    background-size: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 150px;
+    width: 200px;
+    color: white;
+    text-align: center;
+    border-radius: 30px;
+    margin-left: 130px;
+}
+
+.main3 {
+    display: inline-flex;
+    margin-left: 100px;
+}
+
+.h2 {
+    text-align: center;
+    margin-top: 60px;
+    color: black;
+
+}
+
+.i3 {
+    text-align: center;
+    color: black;
+}
+
+.main4 {
+    background-image: url('./images/m1.jpg');
+    background-repeat: no-repeat;
+    background-size: 210px;
+    background-position: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.s1 {
+    padding-top: 120px;
+    padding-left: 40px;
+    color: white;
+}
+
+.b1 {
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    display: inline-flex;
+    position: absolute;
+    cursor: pointer;
+}
+
+
+.p1 {
+    margin-left: 120px;
+    margin-top: 30px;
+    margin-bottom: 200px;
+    display: inline-flex;
+    position: absolute;
+    border: 3px;
+    border-style: solid;
+    background-color: brown;
+    border-color: brown;
+    color: white;
+
+}
+
+.main5 {
+    background-image: url('./images/m2.jpg');
+    background-repeat: no-repeat;
+    background-size: 210px;
+    background-position: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.s2 {
+    padding-top: 120px;
+    padding-left: 40px;
+    color: white;
+}
+
+.b3 {
+    margin-left: 20px;
+    margin-top: 14px;
+    display: inline-flex;
+    position: absolute;
+    width: 80px;
+    height: 20px;
+    cursor: pointer;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    color: red;
+    background-color: white;
+}
+
+.p2 {
+    margin-left: 120px;
+    margin-top: 10px;
+    margin-bottom: 200px;
+    display: inline-flex;
+    position: absolute;
+    border: 3px;
+    border-style: solid;
+    background-color: brown;
+    border-color: brown;
+    color: white;
+
+}
+
+.main6 {
+    background-image: url('./images/m3.jpg');
+    background-repeat: no-repeat;
+    background-size: 210px;
+    background-position: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.b4 {
+    margin-left: 20px;
+    margin-top: 14px;
+    display: inline-flex;
+    position: absolute;
+    width: 80px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.p3 {
+    margin-left: 120px;
+    margin-top: 10px;
+    margin-bottom: 200px;
+    display: inline-flex;
+    position: absolute;
+    border: 3px;
+    border-style: solid;
+    background-color: brown;
+    border-color: brown;
+    color: white;
+
+}
+
+.s3 {
+    padding-top: 120px;
+    padding-left: 40px;
+    color: white;
+}
+
+.main7 {
+    background-image: url('./images/m4.jpg');
+    background-repeat: no-repeat;
+    background-size: 210px;
+    background-position: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 20px;
+}
+
+.b5 {
+    margin-left: 20px;
+    margin-top: 30px;
+    display: inline-flex;
+    position: absolute;
+    width: 80px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.p4 {
+    margin-left: 120px;
+    margin-top: 26px;
+    margin-bottom: 200px;
+    display: inline-flex;
+    position: absolute;
+    border: 3px;
+    border-style: solid;
+    background-color: brown;
+    border-color: brown;
+    color: white;
+
+}
+
+.s4 {
+    padding-top: 120px;
+    padding-left: 40px;
+    color: white;
+}
+
+.flex {
+    display: inline-flex;
+    gap: 160px;
+    margin-left: 180px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+button {
+    cursor: pointer;
+}
+
+.ALL {
+    background-color: brown;
+    height: 200px;
+    padding: 60px;
+
+}
+
+.line {
+    border: none;
+    height: 6px;
+    background-color: white;
+    width: 50%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.Prod {
+    margin-top: 60px;
+    color: white;
+}
+
+.coofee {
+
+    color: white;
+    margin-top: 40px;
+}
+
+.pro {
+    display: flex;
+    gap: 70px;
+    margin-left: 490px;
+}
+
+.image1 {
+    width: 40px;
+    border-radius: 10px;
+}
